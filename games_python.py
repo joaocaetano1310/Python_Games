@@ -1,5 +1,6 @@
-﻿# Games Python
+# Games Python
 
+import os
 import random
 
 # Pedra Papel e Tesoura
@@ -42,6 +43,7 @@ def ppt():
         else:
             print("Resposta inválida. Encerrando o jogo.")
             break
+
 
 def menu():
 
